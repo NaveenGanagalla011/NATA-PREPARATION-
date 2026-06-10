@@ -1,0 +1,6 @@
+{
+  "name": "Naveen NATA 2026",
+  "description": "An AI-powered preparation app for the NATA exam, featuring AI-generated Mock Tests, an AI-guided Drawing critique assistant, and a Theory Hub that auto-summarizes reference materials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
